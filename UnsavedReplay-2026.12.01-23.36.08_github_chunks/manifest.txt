@@ -1,0 +1,7 @@
+Original filename: UnsavedReplay-2026.12.01-23.36.08.replay
+Original size: 1160484 bytes
+SHA-256: 6643ba988fb0e35f65ea6159cde00d7e87b520f2b19a42517ef49597062496c9
+Encoding: Base64
+Chunk size: 400000 characters maximum
+Number of parts: 4
+Reconstruction: concatenate the part files in numeric order, then Base64-decode the result.
